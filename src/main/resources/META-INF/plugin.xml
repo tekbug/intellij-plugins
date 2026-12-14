@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>com.mpesa.mlogs.idea</id>
     <name>MLogs (MLF4J)</name>
-    <vendor>M-Pesa</vendor>
+    <vendor>Muhammed Murad</vendor>
     <description><![CDATA[
         Provides IntelliJ IDEA support for the MLogs <code>@MLF4J</code> annotation:
         resolves the compile-time <code>private static final MLogger logger</code> field with full
