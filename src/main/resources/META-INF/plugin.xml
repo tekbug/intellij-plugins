@@ -1,6 +1,6 @@
 <idea-plugin>
     <id>com.mpesa.mlogs.idea</id>
-    <name>MLogs (@MLF4J)</name>
+    <name>MLogs (MLF4J)</name>
     <vendor>M-Pesa</vendor>
     <description><![CDATA[
         Provides IntelliJ IDEA support for the MLogs <code>@MLF4J</code> annotation:

@@ -34,7 +34,7 @@ dependencies {
 intellijPlatform {
     pluginConfiguration {
         id = "com.mpesa.mlogs.idea"
-        name = "MLogs (@MLF4J)"
+        name = "MLogs (MLF4J)"
         version = project.version.toString()
         description = """
             Provides IntelliJ IDEA support for the MLogs <code>@MLF4J</code> annotation:
