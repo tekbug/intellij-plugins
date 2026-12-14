@@ -1,0 +1,18 @@
+<idea-plugin>
+    <id>com.mpesa.mlogs.idea</id>
+    <name>MLogs (@MLF4J)</name>
+    <vendor>M-Pesa</vendor>
+    <description><![CDATA[
+        Provides IntelliJ IDEA support for the MLogs <code>@MLF4J</code> annotation:
+        resolves the compile-time <code>private static final MLogger logger</code> field with full
+        code completion, type checking, go-to-declaration, and editor diagnostics.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.java</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <lang.psiAugmentProvider implementation="com.mpesa.mlogs.idea.MLF4JAugmentProvider"/>
+        <annotator language="JAVA" implementationClass="com.mpesa.mlogs.idea.MLF4JAnnotator"/>
+    </extensions>
+</idea-plugin>
